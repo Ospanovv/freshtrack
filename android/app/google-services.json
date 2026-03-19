@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "9779368349",
+    "project_id": "freshtrack-ai-sagadat",
+    "storage_bucket": "freshtrack-ai-sagadat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:9779368349:android:55ed723baadc56e0fc5f74",
+        "android_client_info": {
+          "package_name": "com.example.freshtrack_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "9779368349-k1iocf67cu4h848quoa0c7f4mn8q143k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.freshtrack_ai",
+            "certificate_hash": "e57bcc5f3dc5ecb473e43c6d7b609471888a4323"
+          }
+        },
+        {
+          "client_id": "9779368349-ro7ek5390g91gmn6v4m7jrr3k274pv30.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_NosB7zgiO-wRagV19cz7h4P0_hdblPw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "9779368349-ro7ek5390g91gmn6v4m7jrr3k274pv30.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "9779368349-kolcv8uvtfv53q9noekk81no5pcmesmb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.freshtrackAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
